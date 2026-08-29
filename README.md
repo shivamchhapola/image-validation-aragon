@@ -123,5 +123,4 @@ The repository includes pre-generated test image variants in `test_images/genera
 
 ## 📄 Documentation Links
 - [System Architecture](ARCHITECTURE.md)
-- [Interview & Design Highlights](INTERVIEW_NOTES.md)
 - [Developer Setup Guide](SETUP_GUIDE.md)
