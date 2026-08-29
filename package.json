@@ -1,0 +1,17 @@
+{
+  "name": "aragon-image-validator",
+  "version": "1.0.0",
+  "description": "Smart Image Validation & Cloud Storage System",
+  "main": "backend/src/server.js",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "dev:backend": "node backend/src/server.js",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev": "node backend/src/server.js",
+    "build": "npm --prefix frontend run build",
+    "test": "node backend/tests/run_tests.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

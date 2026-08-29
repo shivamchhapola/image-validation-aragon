@@ -1,0 +1,1 @@
+This is not an image file. It is plain text and should be rejected by the validator.
